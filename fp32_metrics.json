@@ -1,0 +1,26 @@
+{
+  "threshold": 1.9235050678253174,
+  "accuracy": 0.9991821064930729,
+  "precision": 0.9990209594597295,
+  "recall": 1.0,
+  "f1": 0.9995102399824086,
+  "fpr": 0.0049445005045408675,
+  "tn": 9861,
+  "fp": 49,
+  "fn": 0,
+  "tp": 50000,
+  "roc_auc": 0.9993342502522704,
+  "pr_auc": 0.9998608169336582,
+  "per_attack_detection_rate": {
+    "gafgyt.combo": 1.0,
+    "gafgyt.junk": 1.0,
+    "gafgyt.scan": 1.0,
+    "gafgyt.tcp": 1.0,
+    "gafgyt.udp": 1.0,
+    "mirai.ack": 1.0,
+    "mirai.scan": 1.0,
+    "mirai.syn": 1.0,
+    "mirai.udp": 1.0,
+    "mirai.udpplain": 1.0
+  }
+}

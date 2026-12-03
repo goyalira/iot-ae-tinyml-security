@@ -1,0 +1,7 @@
+config,case,volatile_receiver,persistent_seq_receiver
+TLS only,B1 replay of old msg #5 right after receiver restart (inside 30 s window),ok,ok
+TLS only,A  delayed delivery of validly signed msg #21 after >30 s,ok,ok
+TLS only,"B2 replay of old msg #5 after the 30 s window, receiver already restarted",ok,ok
+TLS + HMAC + seq + timestamp,B1 replay of old msg #5 right after receiver restart (inside 30 s window),ok,replay
+TLS + HMAC + seq + timestamp,A  delayed delivery of validly signed msg #21 after >30 s,stale,stale
+TLS + HMAC + seq + timestamp,"B2 replay of old msg #5 after the 30 s window, receiver already restarted",stale,stale

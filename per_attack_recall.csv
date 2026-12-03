@@ -1,0 +1,11 @@
+,Autoencoder (seed 42),Isolation Forest,PCA reconstruction,One-Class SVM
+gafgyt.combo,1.0,0.5514,1.0,1.0
+gafgyt.junk,1.0,0.9948,1.0,1.0
+gafgyt.scan,1.0,0.9654,1.0,1.0
+gafgyt.tcp,1.0,0.0006,1.0,1.0
+gafgyt.udp,1.0,0.0004,1.0,1.0
+mirai.ack,1.0,1.0,1.0,1.0
+mirai.scan,1.0,0.9982,1.0,1.0
+mirai.syn,1.0,0.8464,1.0,1.0
+mirai.udp,1.0,0.9998,1.0,1.0
+mirai.udpplain,1.0,1.0,1.0,1.0

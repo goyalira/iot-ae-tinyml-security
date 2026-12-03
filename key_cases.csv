@@ -1,0 +1,8 @@
+case,result
+shared key leaked: forge as dev1,ok
+shared key leaked: forge as dev2,ok
+legitimate dev1 message (key K1),ok
+dev2 key leaked: forge as dev2,ok
+dev2 key leaked: forge as dev1 (signed with K2),bad_mac
+dev2 key leaked: claim unknown device dev3,unknown_dev
+legitimate dev1 message still accepted afterwards,ok
